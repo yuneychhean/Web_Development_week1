@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App quiz</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background-color: rgb(171, 166, 166);
+            height: 3rem;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .container div {
+            cursor: pointer;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .img {
+            max-width: 600px;
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .btn{
+            text-decoration: none;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div><img src="./img/logo.png" width="30px" alt="Logo"></div>
+            <div>Quiz app</div>
+        </div>
+        <div class="container">
+            <a class="btn" href="./View/edit/index.html">Edit</a>
+            <a class="btn" href="./View/Play/index.html">Play</a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <img class="img" src="./img/welcome.jpg" alt="Welcome">
+    </div>
+</body>
+
+</html>
